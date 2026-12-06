@@ -115,7 +115,14 @@ img { display: block; max-width: 100%; }
 }
 .about-page h1 { margin: 0 0 28px; font-weight: 600; letter-spacing: -.045em; font-size: clamp(2.15rem, 5vw, 4.25rem); }
 .about-copy { max-width: 60ch; margin: 0; font-size: clamp(17px, 2.1vw, 25px); line-height: 1.55; letter-spacing: -.015em; }
-.about-portrait { width: 100%; max-width: 500px; height: auto; }
+.about-portrait {
+  width: min(60%, 300px);
+  height: auto;
+  aspect-ratio: auto 1018 / 1026;
+  object-fit: contain;
+  align-self: start;
+  justify-self: start;
+}
 .social-links { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 30px; margin: 32px 0 0; padding: 0; font-size: .875rem; }
 
 .project-page { padding: 0 var(--gutter); }
